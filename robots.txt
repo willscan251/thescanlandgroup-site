@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thescanlandgroup.com/sitemap.xml

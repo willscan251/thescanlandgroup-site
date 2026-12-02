@@ -3,9 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>News & Events | The Scanland Group</title>
-  <meta name="description" content="News, events, and announcements from The Scanland Group.">
-  <link rel="stylesheet" href="/assets/tsg.css?v=20261015">
+  <!-- SEO -->
+  <title>News &amp; Events | The Scanland Group</title>
+  <meta name="description" content="News, announcements and upcoming events from The Scanland Group, including updates on the Mission-Driven Momentum podcast.">
+  <link rel="canonical" href="https://thescanlandgroup.com/news-events">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Scanland Group">
+  <meta property="og:title" content="News &amp; Events | The Scanland Group">
+  <meta property="og:description" content="News, announcements and upcoming events from The Scanland Group, including updates on the Mission-Driven Momentum podcast.">
+  <meta property="og:url" content="https://thescanlandgroup.com/news-events">
+  <meta property="og:image" content="https://thescanlandgroup.com/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /SEO -->
+  <!-- Google tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T3H7SQR3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Newsletter sign-ups post to Zoho, so count them as they are sent.
+    document.addEventListener('submit', function (e) {
+      if (e.target && /maillist-manage\.net/.test(e.target.action || '')) gtag('event', 'sign_up', { method: 'newsletter' });
+    }, true);
+  </script>
+  <!-- /Google tag -->
+  <link rel="stylesheet" href="/assets/tsg.css?v=20261125">
   <script src="https://cms.scanland.org/cms.js"></script>
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
@@ -17,7 +41,7 @@
   <header>
     <div class="navbar">
       <a href="/" class="brand">
-        <img class="logo" src="/assets/images/tsg.png" alt="TSG Logo">
+        <img class="logo" src="/assets/images/tsg.webp" alt="TSG Logo">
         <span class="brand-name">The Scanland Group</span>
       </a>
       <button class="menu-toggle" aria-label="Toggle menu">☰</button>
@@ -48,7 +72,7 @@
 
   <main>
     <div class="mission-box">
-      <h2>News &amp; Events</h2>
+      <h1>News &amp; Events</h1>
       <p>
         The latest updates, announcements, and upcoming happenings for<br>The Scanland Group.
       </p>
@@ -59,7 +83,7 @@
       <div class="news-grid">
         <!-- Summit Card (left) -->
         <!--<div class="event-card">
-          <img src="/assets/images/sacnp.png" alt="Summit" class="event-image">
+          <img src="/assets/images/sacnp.png" alt="Summit" class="event-image" loading="lazy" decoding="async">
           <h2>2025 South Alabama Nonprofit Summit</h2>
           <p><strong>Date:</strong> Thursday, July 17, 2025<br>
              <strong>Time:</strong> 8:30 AM to 3:30 PM<br>
@@ -76,7 +100,7 @@
 
         <!-- Podcast Coming Soon Card -->
         <div class="event-card">
-          <img src="/assets/images/missiondriven.png" alt="Mission-Driven Momentum Podcast" class="event-image">
+          <img src="/assets/images/missiondriven.webp" alt="Mission-Driven Momentum Podcast" class="event-image" loading="lazy" decoding="async">
           <h2>Mission-Driven Momentum: <br>Nonprofits, Leadership &amp; Growth</h2>
           <p><strong>Taking a break</strong></p><br>
           <p>Our podcast for purpose-driven leaders and nonprofit innovators<br>is taking a break while we rework the format. We'll be back with new episodes.<br>Every past episode is still available.</p>

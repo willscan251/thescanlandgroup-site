@@ -3,9 +3,33 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <!-- SEO -->
   <title>Podcast &amp; Blog | The Scanland Group</title>
   <meta name="description" content="Mission-Driven Momentum, the podcast from The Scanland Group for nonprofit and purpose-driven leaders.">
-  <link rel="stylesheet" href="/assets/tsg.css?v=20261015">
+  <link rel="canonical" href="https://thescanlandgroup.com/podcast-blog">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Scanland Group">
+  <meta property="og:title" content="Podcast &amp; Blog | The Scanland Group">
+  <meta property="og:description" content="Mission-Driven Momentum, the podcast from The Scanland Group for nonprofit and purpose-driven leaders.">
+  <meta property="og:url" content="https://thescanlandgroup.com/podcast-blog">
+  <meta property="og:image" content="https://thescanlandgroup.com/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /SEO -->
+  <!-- Google tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T3H7SQR3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Newsletter sign-ups post to Zoho, so count them as they are sent.
+    document.addEventListener('submit', function (e) {
+      if (e.target && /maillist-manage\.net/.test(e.target.action || '')) gtag('event', 'sign_up', { method: 'newsletter' });
+    }, true);
+  </script>
+  <!-- /Google tag -->
+  <link rel="stylesheet" href="/assets/tsg.css?v=20261125">
   <script src="https://cms.scanland.org/cms.js"></script>
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
@@ -17,7 +41,7 @@
   <header>
     <div class="navbar">
       <a href="/" class="brand">
-        <img class="logo" src="/assets/images/tsg.png" alt="TSG Logo">
+        <img class="logo" src="/assets/images/tsg.webp" alt="TSG Logo">
         <span class="brand-name">The Scanland Group</span>
       </a>
       <button class="menu-toggle" aria-label="Toggle menu">☰</button>
@@ -49,10 +73,10 @@
   <main>
     <!-- Podcast Banner -->
     <section class="podcast-blog-section">
-      <img src="/assets/images/missiondriven.png" alt="Mission-Driven Momentum Logo" class="podcast-blog-logo">
+      <img src="/assets/images/missiondriven.webp" alt="Mission-Driven Momentum Logo" class="podcast-blog-logo">
 
       <div class="cta-card">
-        <h2>Mission-Driven Momentum:<br>Nonprofits, Leadership, &amp; Growth</h2>
+        <h1>Mission-Driven Momentum:<br>Nonprofits, Leadership, &amp; Growth</h1>
         <p><strong>Taking a break while we rework the format.</strong></p>
         <p>Mission-Driven Momentum shares strategic insights, practical tools, and conversations for mission-driven leaders. We'll be back with new episodes. Until then, every past episode is available on the platforms below.</p>
         

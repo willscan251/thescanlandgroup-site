@@ -226,13 +226,15 @@ body {
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
 
+.mission-box h1,
 .mission-box h2 {
   margin: 0 0 0.5rem;
   font-size: 2rem;
   color: var(--color-primary);
 }
 
-.mission-box p {
+.mission-box p,
+.mission-box h1.mission-statement {
   margin: 0;
   font-size: 1.1rem;
   font-weight: 600;
@@ -676,6 +678,7 @@ body {
   padding: 2rem 1.5rem;
 }
 
+.cta-card h1,
 .cta-card h2 {
   font-size: 2rem;
   color: var(--color-text);
